@@ -1,25 +1,11 @@
 // Job data structure
 const jobs = [
     {
-        company: "Example Company Inc.",
-        title: "Senior Software Engineer",
-        startDate: "January 2020",
-        endDate: "Present",
-        description: "Led development of scalable web applications using modern technologies. Collaborated with cross-functional teams to deliver high-quality software solutions."
-    },
-    {
-        company: "Tech Solutions Ltd.",
-        title: "Software Developer",
-        startDate: "June 2017",
-        endDate: "December 2019",
-        description: "Developed and maintained enterprise applications. Implemented new features and resolved bugs to improve system performance and user experience."
-    },
-    {
-        company: "StartupXYZ",
-        title: "Junior Developer",
-        startDate: "January 2016",
-        endDate: "May 2017",
-        description: "Assisted in building the company's core product from the ground up. Gained experience in full-stack development and agile methodologies."
+        company: "Cardano Coffee Shop",
+        title: "Social Media Manager, Community Lead and Treasurer",
+        startDate: "March 2022",
+        endDate: "December 2022",
+        description: "I played a lot of roles in my last virtual job down from being the social media manager, community lead and even the treasurer. Being the social media manager I was able to bag collabs for the community even whitelist spots etc and also being the community lead I made the socials of where I worked to be alive down from X to the discord."
     }
     // Add more job entries here as needed
 ];
